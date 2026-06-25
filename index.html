@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sebugorore Solomon Steven | IT Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap');
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .heading { font-family: 'Space Grotesk', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .quadrant {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .quadrant:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-white/80 dark:bg-zinc-900/80 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 bg-blue-600 rounded-2xl flex items-center justify-center text-white font-bold text-xl">SS</div>
+                <span class="heading text-2xl font-semibold tracking-tight">Sebugorore Solomon Steven</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#home" class="nav-link text-zinc-600 dark:text-zinc-400 hover:text-blue-600">Home</a>
+                <a href="#about" class="nav-link text-zinc-600 dark:text-zinc-400 hover:text-blue-600">About</a>
+                <a href="#skills" class="nav-link text-zinc-600 dark:text-zinc-400 hover:text-blue-600">Skills</a>
+                <a href="#projects" class="nav-link text-zinc-600 dark:text-zinc-400 hover:text-blue-600">Projects</a>
+                <a href="#contact" class="nav-link text-zinc-600 dark:text-zinc-400 hover:text-blue-600">Contact</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <button onclick="toggleDarkMode()" class="p-2 rounded-xl hover:bg-zinc-100 dark:hover:bg-zinc-800">
+                    <i class="fas fa-moon dark:hidden"></i>
+                    <i class="fas fa-sun hidden dark:block"></i>
+                </button>
+                <a href="resume.pdf" 
+                   download="Sebugorore_Solomon_Steven_CV.pdf"
+                   class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-2xl text-sm font-semibold flex items-center gap-2 transition-all">
+                    <i class="fas fa-download"></i>
+                    Resume
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero-bg text-white min-h-[80vh] flex items-center pt-8">
+        <div class="max-w-7xl mx-auto px-6 py-10 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-2 rounded-3xl text-sm">
+                    <div class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
+                    Open to Opportunities
+                </div>
+                <h1 class="heading text-3xl md:text-4xl font-semibold tracking-tighter leading-none">
+                    Full-Stack Developer.<br>Building Scalable,<br>Data-Driven Solutions.
+                </h1>
+                <p class="text-xl text-blue-100 max-w-lg">
+                    Dynamic IT student and Full-Stack Developer passionate about architecting robust web applications using Python (Django), JavaScript, React, and modern databases.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" 
+                       class="px-8 py-4 bg-white text-blue-700 hover:bg-white/90 rounded-3xl font-semibold text-lg flex items-center gap-3 transition-all">
+                        View Projects <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" 
+                       class="px-8 py-4 border border-white/70 hover:bg-white/10 rounded-3xl font-semibold text-lg transition-all">
+                        Let's Connect
+                    </a>
+                </div>
+                <div class="flex gap-8 pt-6">
+                    <div>
+                        <div class="text-4xl font-semibold">5+</div>
+                        <div class="text-sm text-blue-100">Projects Delivered</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-semibold">3</div>
+                        <div class="text-sm text-blue-100">Years Of Experience</div>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="relative flex justify-center md:justify-end">
+                <div class="max-w-[400px] w-full aspect-square bg-white/10 backdrop-blur-3xl rounded-[50rem] p-4 shadow-2xl">
+                    <div class="bg-white rounded-[50rem] h-full flex items-center justify-center overflow-hidden border border-white/50">
+                        <img src="salomon.jpeg" alt="Sebugorore Solomon Steven" 
+                             class="w-full h-full object-cover rounded-[50rem]">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 flex flex-col items-center">
+            <div class="text-xs tracking-widest mb-2">SCROLL TO EXPLORE</div>
+            <i class="fas fa-chevron-down animate-bounce text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 bg-white dark:bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-16 items-center">
+                <div class="md:col-span-5">
+                    <div class="sticky top-24">
+                        <span class="uppercase tracking-widest text-blue-600 font-medium">My Story</span>
+                        <h2 class="heading text-5xl font-semibold tracking-tight mt-3">Building the Future with Code</h2>
+                        <p class="mt-6 text-lg text-zinc-600 dark:text-zinc-400">
+                            A passionate Full-Stack Developer and current Information Technology student with strong expertise in Python (Django), JavaScript, React, and secure database design. Experienced in taking projects from concept to working prototypes.
+                        </p>
+                        <div class="mt-10 flex gap-4">
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-certificate text-amber-500"></i>
+                                <div>ALX Backend Python</div>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-shield-alt text-sky-500"></i>
+                                <div>AI & Cybersecurity Certified</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:col-span-7 space-y-8">
+                    <div class="bg-zinc-100 dark:bg-zinc-800 rounded-3xl p-8">
+                        <h3 class="font-semibold text-xl mb-6">Leadership & Experience</h3>
+                        <div class="space-y-8">
+                            <div class="flex gap-6">
+                                <div class="w-28 text-right text-sm text-zinc-500 shrink-0">2024 — 2026</div>
+                                <div>
+                                    <div class="font-semibold">Director of IT</div>
+                                    <div class="text-blue-600">Banyamulenge University Students Association (BUSA)</div>
+                                    <p class="text-sm text-zinc-600 dark:text-zinc-400 mt-2">Oversee digital infrastructure and provide technical leadership.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6">
+                                <div class="w-28 text-right text-sm text-zinc-500 shrink-0">2024 — 2025</div>
+                                <div>
+                                    <div class="font-semibold">Assistant Minister</div>
+                                    <div class="text-blue-600">6th Guild Governance, Victoria University</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-24 bg-zinc-100 dark:bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="uppercase text-blue-600 text-sm font-semibold tracking-widest">Expertise</span>
+                <h2 class="heading text-5xl font-semibold tracking-tighter mt-2">Technical Skills</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Backend -->
+                <div class="quadrant bg-white dark:bg-zinc-900 p-8 rounded-3xl border border-zinc-100 dark:border-zinc-800">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-indigo-100 dark:bg-indigo-950 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-server text-2xl text-indigo-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="heading text-2xl font-semibold">Backend Engineering</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Python (Django)</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Node.js</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> RESTful APIs</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Authentication</div>
+                    </div>
+                </div>
+
+                <!-- Frontend -->
+                <div class="quadrant bg-white dark:bg-zinc-900 p-8 rounded-3xl border border-zinc-100 dark:border-zinc-800">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-teal-100 dark:bg-teal-950 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-laptop-code text-2xl text-teal-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="heading text-2xl font-semibold">Frontend Development</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> React</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> JavaScript (ES6+)</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> HTML5 / CSS3</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Responsive Design</div>
+                    </div>
+                </div>
+
+                <!-- Databases -->
+                <div class="quadrant bg-white dark:bg-zinc-900 p-8 rounded-3xl border border-zinc-100 dark:border-zinc-800">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-violet-100 dark:bg-violet-950 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-database text-2xl text-violet-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="heading text-2xl font-semibold">Databases & Storage</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> MySQL</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Firebase</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Schema Design</div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="quadrant bg-white dark:bg-zinc-900 p-8 rounded-3xl border border-zinc-100 dark:border-zinc-800">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-amber-100 dark:bg-amber-950 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-tools text-2xl text-amber-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="heading text-2xl font-semibold">Tools & Leadership</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Git & Version Control</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> SDLC</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> MDriven Modeling</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Team Leadership</div>
+                    </div>
+                </div>
+                <!-- Data Analysis -->
+                <div class="quadrant bg-white dark:bg-zinc-900 p-8 rounded-3xl border border-zinc-100 dark:border-zinc-800">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-violet-100 dark:bg-violet-950 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-chart-bar text-2xl text-violet-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="heading text-2xl font-semibold">Data Analysis</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Python (Pandas, NumPy)</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Excel Advanced</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Data Visualization</div>
+                    </div>
+                </div>
+
+                <!-- Project Management -->
+                <div class="quadrant bg-white dark:bg-zinc-900 p-8 rounded-3xl border border-zinc-100 dark:border-zinc-800">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-amber-100 dark:bg-amber-950 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-tasks text-2xl text-amber-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="heading text-2xl font-semibold">Project Management</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> ClickUp</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Asana</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Agile Methodology</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-500"></i> Team Coordination</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+           
+
+    <!-- Projects -->
+    <section id="projects" class="py-24 bg-white dark:bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="uppercase text-blue-600 font-medium">Featured Work</span>
+                <h2 class="heading text-5xl font-semibold tracking-tighter">Technical Projects</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- DT Shopping -->
+                <div class="bg-zinc-100 dark:bg-zinc-800 rounded-3xl p-8">
+                    <h3 class="heading text-3xl font-semibold mb-4">DT Shopping (E-commerce)</h3>
+                    <p class="text-zinc-600 dark:text-zinc-400 mb-6">Full-stack e-commerce platform with real-time features.</p>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex gap-3"><i class="fas fa-check text-emerald-500 mt-1"></i> React + Node.js / Firebase backend</li>
+                        <li class="flex gap-3"><i class="fas fa-check text-emerald-500 mt-1"></i> Secure authentication & real-time database</li>
+                    </ul>
+                    <div class="mt-6 text-xs text-zinc-500">Tech: React, Node.js, Firebase, JavaScript</div>
+                </div>
+
+                <!-- E-Voting -->
+                <div class="bg-zinc-100 dark:bg-zinc-800 rounded-3xl p-8">
+                    <h3 class="heading text-3xl font-semibold mb-4">E-Voting System</h3>
+                    <p class="text-zinc-600 dark:text-zinc-400 mb-6">Secure digital voting architecture.</p>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex gap-3"><i class="fas fa-check text-emerald-500 mt-1"></i> Object-oriented modeling with MDriven</li>
+                        <li class="flex gap-3"><i class="fas fa-check text-emerald-500 mt-1"></i> Relational database validation</li>
+                    </ul>
+                    <div class="mt-6 text-xs text-zinc-500">Tech: MDriven, Database Design, Python</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-zinc-900 text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="heading text-5xl font-semibold tracking-tighter">Let's Connect</h2>
+            <p class="mt-6 text-xl text-zinc-400 max-w-md mx-auto">
+                Open to full-stack developer roles, freelance projects, and technical discussions.
+            </p>
+            
+            <div class="mt-12 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="resume.pdf" 
+                   download="Sebugorore_Solomon_Steven_CV.pdf"
+                   class="px-10 py-5 bg-white text-zinc-900 rounded-3xl font-semibold flex items-center justify-center gap-3 hover:scale-105 transition-all">
+                    <i class="fas fa-download"></i>
+                    Download Resume (PDF)
+                </a>
+                <a href="mailto:sebugororesalomonsteven@gmail.com" 
+                   class="px-10 py-5 border border-white/50 hover:bg-white/10 rounded-3xl font-semibold flex items-center justify-center gap-3 transition-all">
+                    <i class="fas fa-envelope"></i>
+                    Email Me
+                </a>
+            </div>
+
+            <div class="mt-12 flex flex-col gap-6 items-center">
+                <a href="https://wa.me/256768977458" target="_blank" 
+                   class="flex items-center gap-3 text-lg hover:text-blue-400 transition">
+                    <i class="fab fa-whatsapp text-3xl"></i>
+                    <span>WhatsApp: +256 768 977 458</span>
+                </a>
+                <a href="tel:+256761031284" class="flex items-center gap-3 text-lg hover:text-blue-400 transition">
+                    <i class="fas fa-phone"></i>
+                    <span>Call: +256 761 031 284</span>
+                </a>
+                <a href="https://linkedin.com/in/sebugorore-solomon-steven" target="_blank" 
+                   class="flex items-center gap-3 text-lg hover:text-blue-400 transition">
+                    <i class="fab fa-linkedin text-3xl"></i>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-zinc-400 py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center text-sm">
+            <p>&copy; 2026 Sebugorore Solomon Steven. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleDarkMode() {
+            document.documentElement.classList.toggle('dark');
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
